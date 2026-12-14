@@ -26,7 +26,6 @@ public class MainFrame extends JFrame {
         logoLabel.setBorder(new EmptyBorder(0, 5, 20, 5));
         sidebarPanel.add(logoLabel);
 
-        // Modulele (restul au placeholder momentan si le inlocuim pe rand)
         registerModule(new DelayModule());
         registerModule(new EncapsulationModule());
         registerModule(new HttpModule());
